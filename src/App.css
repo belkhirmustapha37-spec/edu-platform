@@ -1,0 +1,64 @@
+:root{
+  --ink:#20241f;
+  --paper:#f6f4ee;
+  --panel:#eeebe1;
+  --accent:#7c6a46;
+  --line:#d8d3c4;
+  --sage:#6b7d68;
+  --wrong:#a8503f;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Cairo', sans-serif;
+  direction:rtl;
+}
+.app{max-width:720px; margin:0 auto; padding:24px;}
+.app-header{
+  display:flex; justify-content:space-between; align-items:center;
+  padding-bottom:20px; margin-bottom:30px; border-bottom:1px solid var(--line);
+}
+.app-header h1{font-size:24px;}
+.progress-text{font-size:14px; color:var(--sage);}
+
+.lesson-list h2{margin-bottom:16px;}
+.lesson-card{
+  display:flex; justify-content:space-between; align-items:center;
+  width:100%; padding:18px 20px; margin-bottom:10px;
+  background:var(--panel); border:1px solid var(--line); border-radius:6px;
+  cursor:pointer; text-align:right; font-family:inherit;
+}
+.lesson-card h3{font-size:17px; margin:0 0 4px;}
+.meta{font-size:13px; color:var(--sage);}
+.badge{
+  background:var(--accent); color:var(--paper);
+  padding:4px 10px; border-radius:20px; font-size:13px;
+}
+
+.btn-link{
+  background:none; border:none; color:var(--accent);
+  cursor:pointer; font-size:14px; padding:0; margin-bottom:16px;
+}
+.lesson-content{
+  white-space:pre-wrap; font-family:inherit; background:var(--panel);
+  padding:20px; border-radius:6px; line-height:1.8; margin-bottom:30px;
+}
+
+.quiz-question{margin-bottom:20px;}
+.quiz-options{display:flex; flex-direction:column; gap:8px; margin-top:10px;}
+.quiz-option{
+  padding:12px 16px; border:1px solid var(--line); background:var(--paper);
+  border-radius:6px; text-align:right; cursor:pointer; font-family:inherit;
+}
+.quiz-option.selected{border-color:var(--accent);}
+.quiz-option.correct{background:#e3ead8; border-color:var(--sage);}
+.quiz-option.wrong{background:#f3ded9; border-color:var(--wrong);}
+.quiz-option.correct-reveal{border-color:var(--sage);}
+
+.btn-primary{
+  padding:12px 26px; background:var(--ink); color:var(--paper);
+  border:none; border-radius:6px; cursor:pointer; font-family:inherit;
+}
+.btn-primary:disabled{opacity:0.4; cursor:not-allowed;}
